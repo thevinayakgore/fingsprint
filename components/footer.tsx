@@ -2,7 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { Button } from "./ui/button";
 import { FaXTwitter } from "react-icons/fa6";
-import { FiGithub, FiLinkedin } from "react-icons/fi";
+import { FiGithub, FiInstagram } from "react-icons/fi";
 
 export default function Footer() {
   return (
@@ -15,7 +15,7 @@ export default function Footer() {
           target="_blank"
           aria-label="GitHub"
           rel="noopener noreferrer"
-          href="https://github.com/thevinayakgore/FingSprint"
+          href="https://github.com/thevinayakgore/fingsprint"
         >
           <Button
             size="icon"
@@ -41,16 +41,16 @@ export default function Footer() {
         </Link>
         <Link
           target="_blank"
-          aria-label="LinkedIn"
+          aria-label="Instagram"
           rel="noopener noreferrer"
-          href="https://www.linkedin.com/in/thevinayakgore"
+          href="https://www.instagram.com/thevinayakgore/"
         >
           <Button
             size="icon"
             variant="outline"
             className="bg-white! text-black! border-primary! ring-2 ring-white"
           >
-            <FiLinkedin className="w-5 h-5 hover:text-primary transition-colors" />
+            <FiInstagram className="w-5 h-5 hover:text-primary transition-colors" />
           </Button>
         </Link>
       </div>

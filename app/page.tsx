@@ -145,10 +145,10 @@ export default function Home() {
         {/* Ideal WPM Card */}
         <IdealWPM />
         {/* Typing Test Card */}
-        <Card>
+        <Card className="bg-primary/15 backdrop-blur-md border-5 border-background ring-2 ring-primary/50 rounded-3xl">
           <CardHeader>
-            <CardTitle className="flex items-center gap-2">
-              <FaKeyboard className="text-primary" /> Typing Test
+            <CardTitle className="flex items-center gap-3 text-xl font-medium">
+              <FaKeyboard className="pt-1 text-primary size-5 md:size-8" /> Typing Test
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -171,7 +171,7 @@ export default function Home() {
               </p>
             </div>
             <div className="space-y-2">
-              <Label>Type the text above : </Label>
+              <Label>Type the text above </Label>
               <Input
                 id="typing-input"
                 ref={inputRef}
@@ -183,7 +183,7 @@ export default function Home() {
                     ? "Test completed ! Click Restart Test to try again"
                     : "Start typing..."
                 }
-                className="text-sm md:text-lg py-4 md:py-6"
+                className="bg-background! ring-1 ring-primary outline-0! shadow-lg text-sm md:text-lg py-4 md:py-6"
                 autoFocus
               />
             </div>

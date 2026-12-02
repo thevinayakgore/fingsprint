@@ -3,7 +3,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
 
 export default function Instructions () {
   return (
-      <Card className="w-full">
+      <Card className="bg-primary/15 backdrop-blur-md border-5 border-background ring-2 ring-primary/50 rounded-3xl w-full">
         <CardHeader>
           <CardTitle>How it Works</CardTitle>
         </CardHeader>

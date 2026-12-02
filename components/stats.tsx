@@ -42,7 +42,7 @@ export default function Stats({
   formatTime,
 }: StatsCardProps) {
   return (
-    <Card className="md:col-span-1 md:max-h-[55rem]">
+    <Card className="md:col-span-1 bg-primary/15 backdrop-blur-md border-5 border-background ring-2 ring-primary/50 rounded-3xl md:max-h-220">
       <CardHeader>
         <CardTitle className="flex items-center gap-2">
           <FiClock className="text-primary" /> Your Stats
